@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: var(--bg-color);
+    transition: background 0.3s, color 0.3s;
+  }
+  :root {
+    --bg-color: #f0f0f0;
+    --text-color: #000;
+    --btn-color: #007bff;
+    --operator-color: #ff9800;
+    --equal-color: #4caf50;
+    --clear-color: #f44336;
+  }
+  .dark {
+    --bg-color: #121212;
+    --text-color: #fff;
+    --btn-color: #1e88e5;
+    --operator-color: #ffb74d;
+    --equal-color: #66bb6a;
+    --clear-color: #ef5350;
+  }
+  .calculator {
+    background: var(--bg-color);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    width: 480px;
+    color: var(--text-color);
+  }
+  #display {
+    width: 100%;
+    height: 50px;
+    font-size: 1.5em;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    background: #f9f9f9;
+    border-radius: 8px;
+    margin-bottom: 15px;
+  }
+  .dark #display {
+    background: #333;
+    color: var(--text-color);
+  }
+  .buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  button {
+    padding: 15px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  .number { background: var(--btn-color); color: white; }
+  .operator { background: var(--operator-color); color: white; }
+  .equal { background: var(--equal-color); color: white; }
+  .clear { background: var(--clear-color); color: white; }
+  .percent { background: #9c27b0; color: white; }
+  button:hover { filter: brightness(85%); }
+  .toggle-theme {
+    grid-column: span 4;
+    background: #555;
+    color: white;
+  }
